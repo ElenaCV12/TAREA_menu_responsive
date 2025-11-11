@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maquetación Menú Responsive</title>
+    <link rel="stylesheet" href="css/escritorio.css">
+    <link rel="stylesheet" href="css/movil.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+</head>
+<body>
+    <header class="centrar ancho">
+        <figure>
+            <img src="imagenes/logo_arriba.png" alt="">
+        </figure>
+        <div>
+            <a href="#" id="icono_menu"><i class="fa-solid fa-bars"></i></a>
+        </div>
+
+        <nav id="menu">
+            <ul>
+                <li>
+                    <a href="#">Inicio</a>
+                    <a href="#">Servicios</a>
+                    <a href="#">Nuestros Productos</a>
+                    <a href="#">Contactanos</a>
+                </li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <section class="img1 ancho centrar">
+        <figure>
+            <img src="imagenes/foto_slide.jpg" alt="">
+            <div class="texto">
+                <h2>Cultivamos verduras orgánicas</h2>
+                <h2>y las traemos a las traemos</h2>
+                <h2>a tu mesa</h2>
+            </div>
+        </figure>
+    </section><br><br>
+
+    <div class="titulo ancho centrar">
+        <h2>Nuestros Servicios</h2>
+        <p>Lo que ofrecemos</p>
+    </div>
+    <br><br>
+    <section class="contenido ancho centrar">
+        <article>
+            <div>
+                <figure>
+                    <img src="imagenes/icono1.png" alt="">
+                </figure>
+            </div>
+            <div>
+                <h3>Ganado Vacuno</h3><br>
+                <p>Carne de res producida sin ingeniería</p>
+                <p>genética, uso de radiación ionizante o lodos</p>
+                <p>de depuradora.</p>
+            </div><br><br>
+        </article>
+
+
+        <article>
+            <div>
+                <figure>
+                    <img src="imagenes/icono2.png" alt="">
+                </figure>
+            </div>
+            <div>
+                <h3>Productos Lácteos</h3><br>
+                <p>Los productos lácteos como la leche,</p>
+                <p>queso y el yogur contienen los nutrientes que</p>
+                <p>su cuerpo necesita.</p>
+            </div><br><br>
+        </article>
+
+        <article>
+            <div>
+                <figure>
+                    <img src="imagenes/icono3.png" alt="">
+                </figure>
+            </div>
+            <div>
+                <h3>Frutas de la huerta</h3><br>
+                <p>Cubre todo lo que necesita saber para</p>
+                <p>cultivar y comercializar con éxito sus</p>
+                <p>propias frutas orgánicas de huerta.</p>
+            </div><br><br>
+        </article>
+
+    </section><br><br>
+
+    <footer class="ancho centrar">
+        <div>
+            <figure>
+                <img src="imagenes/logo_abajo.png" alt="">
+            </figure>
+        </div>
+    </footer>
+
+    <script>
+        $("#icono_menu").click(function(){
+            $("#menu").slideToggle();
+        });
+    </script>
+
+</body>
+</html>

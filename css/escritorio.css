@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial,sans-serif;
+}
+
+.ancho{
+    max-width: 1200px;
+    margin: auto;
+
+}
+
+.margen{
+    padding: 15px;
+}
+
+.centrar {
+    text-align: center;
+}
+
+header{
+    background-color: #f3f3f3;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+header div{
+    display: none;
+    width: 50px;
+    height: 50px;
+}
+
+header figure{
+    margin: 0;
+    width: 150px;
+    height: auto;
+}
+
+header figure img{
+    width: 100%;
+    height: auto;
+}
+
+nav{
+    display:block;
+    text-align: center;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    padding: 10px 15px;
+    display: inline-block;
+}
+
+
+.img1 figure{
+    position: relative;
+    max-width: 100%;
+    overflow: hidden;
+    height: 400px;
+    margin: auto;
+}
+
+.img figure img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.img1 figure .texto{
+    position: absolute;
+    top: 40%;
+    left: 40%;
+    transform: translate(-40%, -40%);
+    color: white;
+    font-size: 20px;
+    text-align: left;
+}
+
+.titulo{
+    width: 100%;
+    text-align: center;
+}
+
+.titulo p{
+    color: #6cb500;
+}
+
+.contenido{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.contenido article{
+    width: 350px;
+    background-color: #f3f3f3;
+    border-radius: 15px;
+}
+
+.contenido article figure{
+    width: 100px;
+    height: 150px;
+    margin: auto;
+    padding-top: 30px;
+}
+
+.contenido article figure img{
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.contenido p{
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.contenido h3{
+    color: #6cb500;
+    font-weight: bold;
+}
+
+footer{
+    background-color: #6cb500;
+    width: 100%;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer figure{
+    width: 250px;
+    height: auto;
+}
+
+footer figure img{
+    width: 100%;
+    height: auto;
+}

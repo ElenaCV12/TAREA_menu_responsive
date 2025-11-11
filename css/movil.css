@@ -1,0 +1,70 @@
+@media (max-width: 768px) {
+
+    header {
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    header div {
+        display: flex;
+        align-items: center;
+    }
+
+    nav {
+        display: block;
+        flex-basis: 100%; 
+        order: 3;
+        text-align: left;
+        background-color: #f3f3f3;
+        padding: 10px 0;
+    }
+
+    nav ul {
+        list-style: none;
+    }
+
+    nav ul li {
+        margin: 0 15px;
+        border-bottom: 2px dotted #ccc;
+    }
+
+    nav ul li:last-child {
+        border-bottom: none;
+    }
+
+
+    nav ul li a {
+        display: block; 
+        padding: 15px 5px;
+        color: #555;
+        font-weight: normal;
+    }
+    
+    .img1 figure {
+        height: 300px;
+    }
+
+    .img1 figure .texto {
+        font-size: 18px; 
+        text-align: center;
+        width: 90%;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%); 
+    }
+
+    .contenido {
+        flex-direction: column;
+        gap: 25px; 
+    }
+
+    .contenido article {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    .contenido article figure{
+        height: 120px; 
+        padding-top: 20px;
+    }
+}
